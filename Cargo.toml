@@ -138,8 +138,8 @@ async-trait = "0.1.83"
 aws-config = { version = "=1.5.18", features = ["behavior-version-latest"] } # pinned because very next version (1.6.0) starts pulling in `aws-lc-rs`/`aws-lc-sys` which include native C code
 aws-credential-types = "1.2.3"
 aws-sdk-acmpca = { version = "1.70.0", default-features = false, features = ["rt-tokio"] }
-aws-sdk-firehose = "=1.68.0" # pinned because very next version (1.69.0) starts pulling in `aws-lc-rs`/`aws-lc-sys` which include native C code
-aws-sdk-s3 = { version = "=1.50.0" }
+aws-sdk-firehose = "=1.80.0" # pinned because very next version (1.69.0) starts pulling in `aws-lc-rs`/`aws-lc-sys` which include native C code
+aws-sdk-s3 = { version = "=1.91.0" }
 aws-sdk-ssm = { version = "1.71.0", default-features = false, features = ["rt-tokio"] }
 aws-sdk-sts = { version = "1.68.0", default-features = false, features = ["rt-tokio"] }
 # setting smithy like so to avoid pulling in aws-lc-rs for aws-sdk-ssm
@@ -152,7 +152,7 @@ backtrace = "0.3.71"
 base64 = "0.22.1"
 blake3 = "1.5.5"
 bollard = "0.18.1"
-bytes = "1.9.0"
+bytes = "1.11.1"
 chrono = { version = "0.4.39", features = ["serde"] }
 ciborium = "0.2.2"
 clap = { version = "4.5.23", features = ["color", "derive", "env", "wrap_help"] }
@@ -227,7 +227,7 @@ pretty_assertions_sorted = "1.2.3"
 proc-macro2 = "1.0.92"
 procfs = "0.17.0"
 quote = "1.0.37"
-rand = "0.8.5"
+rand = "0.9.2"
 rcgen = { version = "0.13.2", default-features = false, features = ["pem", "ring"] }
 refinery = { version = "0.8.14", features = ["tokio-postgres"] }
 regex = "1.11.1"
@@ -253,12 +253,12 @@ spicedb-grpc = "0.1.1"
 strum = { version = "0.26.3", features = ["derive"] }
 syn = { version = "2.0.90", features = ["extra-traits", "full"] }
 sysinfo = "0.33.0"
-tar = "0.4.43"
+tar = "0.4.46"
 tempfile = "3.14.0"
 test-log = { version = "0.2.16", default-features = false, features = ["trace"] }
 thiserror = "2.0.6"
 thread-priority = "1.2.0"
-time = "0.3.37"
+time = "0.3.47"
 tokio = { version = "1.42.0", features = ["full"] }
 tokio-postgres = { version = "0.7.12", features = ["runtime", "with-chrono-0_4", "with-serde_json-1"] }
 tokio-postgres-rustls = { version = "0.13.0" }
@@ -275,7 +275,7 @@ tower-http = { version = "0.4.4", features = ["compression-br", "compression-def
 tracing = { version = "0.1.41" }
 tracing-appender = "0.2.3"
 tracing-opentelemetry = "0.27.0"
-tracing-subscriber = { version = "0.3.19", features = ["env-filter", "json", "std"] }
+tracing-subscriber = { version = "0.3.20", features = ["env-filter", "json", "std"] }
 tracing-tunnel = "0.1.0"
 trybuild = { version = "1.0.101", features = ["diff"] }
 tryhard = "0.5.1"
